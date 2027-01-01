@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d5294288_0a9bb9f7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000093
+      },
+      "writtenOn": "2027-01-01T02:18:40Z",
+      "side": 1,
+      "message": "Fixes touchscreen on focaltech rav",
+      "revId": "34171fd243c0185af434b6c5e652b9d79ad195be",
+      "serverId": "58543e18-2196-4633-8043-7787712585ad"
+    }
+  ]
+}
